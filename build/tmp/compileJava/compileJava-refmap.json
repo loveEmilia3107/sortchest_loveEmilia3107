@@ -1,0 +1,18 @@
+{
+  "mappings": {
+    "com/plinh/baitap/mixin/AbstractContainerScreenAccessor": {
+      "leftPos": "f_97735_:I",
+      "imageWidth": "f_97726_:I",
+      "topPos": "f_97736_:I"
+    }
+  },
+  "data": {
+    "searge": {
+      "com/plinh/baitap/mixin/AbstractContainerScreenAccessor": {
+        "leftPos": "f_97735_:I",
+        "imageWidth": "f_97726_:I",
+        "topPos": "f_97736_:I"
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.plinh.baitap.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "baitap.refmap.json",
+  "mixins": [
+    "AbstractContainerMenu"
+  ],
+  "client": [
+    "AbstractContainerScreenAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

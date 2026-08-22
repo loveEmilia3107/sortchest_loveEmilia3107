@@ -1,0 +1,2 @@
+com/plinh/baitap/mixin/AbstractContainerMenu slots f_38839_
+com/plinh/baitap/mixin/AbstractContainerMenu broadcastChanges ()V m_38946_
