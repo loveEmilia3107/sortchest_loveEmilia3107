@@ -1,9 +1,0 @@
-{
-  "enableButtons": true,
-  "enableKeybinds": true,
-  "instantMode": true,
-  "clickDelayTicks": 1,
-  "buttonOffsetX": 4,
-  "buttonOffsetY": 4,
-  "sortMode": "CATEGORY"
-}
