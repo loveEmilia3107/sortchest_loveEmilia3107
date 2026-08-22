@@ -33,9 +33,9 @@ public class DangKyNut {
         }
         AbstractContainerScreenAccessor acc = (AbstractContainerScreenAccessor) screen;
 
-        int cR = 17; // Chiều rộng mỗi nút
-        int cCao = 17;  // Chiều cao mỗi nút
-         int padding_top = -14;  // căn lề trên
+        int cR = 20; // Chiều rộng mỗi nút
+        int cCao = 20;  // Chiều cao mỗi nút
+        int padding_top = -13;  // căn lề trên
         int padding_right = 50; // căn lề phải
         int tongRongCumNut = cR * 2 + 2;
 
@@ -73,9 +73,9 @@ public class DangKyNut {
             initialMode = CheDoLoc.CATEGORY; // Fallback an toàn nếu config rác
         }
         // Đặt nút chuyển đổi mode (15x15) nằm NGAY BÊN PHẢI nút Sort, lùi xuống 1px để căn giữa
-        int btnX_cd = btnX + cR + 3;
-        int btnY_cd = btnY + 2;
-        Button chuyendoi = new Button(btnX_cd, btnY_cd, cR-4, cCao-4,
+        int btnX_cd = btnX + cR + 2;
+        int btnY_cd = btnY;
+        Button chuyendoi = new Button(btnX_cd, btnY_cd, cR, cCao,
                 new TextComponent(initialMode.nhan()),
                 new Button.OnPress() {
                     @Override
